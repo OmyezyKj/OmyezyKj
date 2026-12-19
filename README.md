@@ -14,12 +14,6 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,java,cpp,cs,go,bash,php,python,html,css,flask,dotnet,azure,firebase,github,sqlite,gamemakerstudio" />
-</p>
-
-## Technologies & Tools
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=js,java,cpp,cs,bash,php,python,html,css,flask,dotnet,firebase,github,sqlite,gamemakerstudio" />
 </p>
 
