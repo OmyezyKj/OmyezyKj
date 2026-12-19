@@ -19,4 +19,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Frida%20Server-Dynamic%20Instrumentation-000000?style=for-the-badge&logo=frida&logoColor=white" />
+  <img src="https://img.shields.io/badge/YoYoToolkit-Game%20Tools-6C3483?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/YoYoCompiler-GameMaker%20Compiler-8E44AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DEX-Dalvik%20Executable-3572A5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Smali-Android%20Bytecode-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apktool-APK%20Reverse%20Engineering-167D9A?style=for-the-badge&logo=android&logoColor=white" />
 </p>
