@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://www.reddit.com/r/thespikegame/comments/1s4oqrb/sara_seo_review_the_most_difficult_s_character_yet"
+  <img src="https://i.namu.wiki/i/m890Vnzq6jJrcxIA2cMx3yYN5Mb9zoAZVnOanrFj1e0LfFGt8uV77SN0HRoQGmicmTtArLddUCTUSASLgZuGLQ.webp"
     </p>
