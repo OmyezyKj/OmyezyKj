@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,java,gamemakerstudio,firebase,html,css,python,flask" />
+  <img src="https://skillicons.dev/icons?i=js,java,cpp,cs,go,bash,php,python,html,css,flask,dotnet,azure,firebase,github,sqlite,gamemakerstudio" />
 </p>
 
 <p align="center">
