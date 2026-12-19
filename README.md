@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://i.namu.wiki/i/m890Vnzq6jJrcxIA2cMx3yYN5Mb9zoAZVnOanrFj1e0LfFGt8uV77SN0HRoQGmicmTtArLddUCTUSASLgZuGLQ.webp"
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQUbtrbxJRCrrklLLRF3eROj7cNel7NKRoCunry67HCQ&s=10"
     alt="Banner"
     width="100%"
   />
