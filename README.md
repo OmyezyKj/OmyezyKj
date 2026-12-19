@@ -12,3 +12,8 @@
     alt="Profile Visitor Counter"
   />
 </p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,java,gamemaker,firebase,html,css,python,flask" />
+  <img src="https://img.shields.io/badge/Frida-000000?style=for-the-badge&logo=frida&logoColor=white" />
+</p>
