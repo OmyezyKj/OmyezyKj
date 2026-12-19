@@ -14,6 +14,9 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,java,gamemaker,firebase,html,css,python,flask" />
-  <img src="https://img.shields.io/badge/Frida-000000?style=for-the-badge&logo=frida&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=js,java,gamemakerstudio,firebase,html,css,python,flask" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frida%20Server-Dynamic%20Instrumentation-000000?style=for-the-badge&logo=frida&logoColor=white" />
 </p>
