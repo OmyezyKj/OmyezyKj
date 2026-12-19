@@ -17,6 +17,12 @@
   <img src="https://skillicons.dev/icons?i=js,java,cpp,cs,go,bash,php,python,html,css,flask,dotnet,azure,firebase,github,sqlite,gamemakerstudio" />
 </p>
 
+## Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,java,cpp,cs,bash,php,python,html,css,flask,dotnet,firebase,github,sqlite,gamemakerstudio" />
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Frida%20Server-Dynamic%20Instrumentation-000000?style=for-the-badge&logo=frida&logoColor=white" />
   <img src="https://img.shields.io/badge/YoYoToolkit-Game%20Tools-6C3483?style=for-the-badge" />
